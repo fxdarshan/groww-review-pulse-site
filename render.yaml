@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: groww-review-pulse
+    name: pip-groww-pulse
     runtime: static
     buildCommand: "true"
     staticPublishPath: ./public
