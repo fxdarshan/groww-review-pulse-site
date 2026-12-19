@@ -3,7 +3,7 @@ services:
     name: pip-groww-pulse
     runtime: static
     buildCommand: "true"
-    staticPublishPath: ./public
+    staticPublishPath: ./docs
     autoDeployTrigger: commit
     headers:
       - path: /*
